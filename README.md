@@ -1,7 +1,7 @@
 # Topic-Aware Stance Detection in Tweets
 
 **Introduction to Machine Learning | American University of Beirut | Fall 2026**  
-**Team:** Arek Bedros Kalayjian, Rami Hassan
+**Team:** Arek Bedros Kalayjian, Rami Hassan, Naji Kharsa
 
 ## Project overview
 
