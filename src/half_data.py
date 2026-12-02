@@ -38,7 +38,7 @@ def main():
                      'vocab_size': vocab, 'train_favg': tr['f_avg'],
                      'val_favg': va['f_avg'], 'val_accuracy': va['accuracy']})
     out = pd.DataFrame(rows)
-    out.to_csv(ROOT / 'half_data_results.csv', index=False)
+    out.to_csv(ROOT / "results" / "half_data_results.csv", index=False)
     half_scores = out.loc[out.fraction == 0.5, 'val_favg'].to_numpy()
     delta = float(full_val['f_avg'] - half_scores.mean())
     print(out.to_string(index=False))
@@ -57,7 +57,7 @@ def main():
     ax.set_title('Effect of training-set size (exploratory validation)')
     ax.legend()
     fig.tight_layout()
-    fig.savefig(ROOT / 'half_data_comparison.png', dpi=200)
+    fig.savefig(ROOT / "figures" / "half_data_comparison.png", dpi=200)
     plt.close(fig)
     print('\nSaved half_data_results.csv and half_data_comparison.png')
 
