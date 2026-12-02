@@ -1,0 +1,7 @@
+{
+  "model": "M3 Linear SVM",
+  "feature": "bow_bigrams",
+  "parameter": 0.01,
+  "selection_metric": "validation Favg",
+  "validation_favg": 0.6206987887981892
+}

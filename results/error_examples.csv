@@ -1,0 +1,61 @@
+model,id,target,tweet,true_stance,predicted_stance,correct
+M0 Majority,1071,Feminist Movement,Watching #missrepresentation .. We must change our world. #womenrule #change #beauty #SemST,FAVOR,AGAINST,False
+M0 Majority,2015,Hillary Clinton,"@koolkat14215 Haha, I LOVE your header! #SemST",NONE,AGAINST,False
+M0 Majority,273,Atheism,Beware of the prosperity doctrines of greed and vanity! #deception #Greed #vanity #truth #wisdom #SemST,NONE,AGAINST,False
+M0 Majority,678,Climate Change is a Real Concern,@_A___L___I_ well they should! Why do you think people in Karachi r dying? because we don't care about our environment! #SemST,FAVOR,AGAINST,False
+M0 Majority,603,Atheism,I'm #SingleBecause MOST of you mortals are some high maintenance whiny ass little bitches! #EarthShatteringMicDrop #FSM #SemST,NONE,AGAINST,False
+M0 Majority,156,Atheism,"The worst day of my life so far is here, setting my Nan to rest. Even as a physicist, times like these make you wonder. #SemST",NONE,AGAINST,False
+M0 Majority,1702,Hillary Clinton,"Problem with #libertarian is it's not even a decreed party. A house devided against itself, will not stand. think this news to #SemST",NONE,AGAINST,False
+M0 Majority,2723,Legalization of Abortion,Spent the WHOLE day on my highlight film from my Israel trip...I'll post the link and Instagram the link to it  #ballislife #SemST,NONE,AGAINST,False
+M0 Majority,828,Climate Change is a Real Concern,The ruling by @Scotus is a major setback for @EPA & the environment.  #dirtycoal #SemST,FAVOR,AGAINST,False
+M0 Majority,2697,Legalization of Abortion,@Catniptwoshoes @hoursofChaos @bindelj if men could get pregnant things would change pretty quickly! #BackOff #SemST,FAVOR,AGAINST,False
+M0 Majority,1382,Feminist Movement,Communists can relate to how we feel. #communist #faith #karlmarx #SemST,NONE,AGAINST,False
+M0 Majority,962,Climate Change is a Real Concern,@RepTomMarino my priority is to address #SemST,NONE,AGAINST,False
+M0 Majority,1259,Feminist Movement,"hooks says that we continue,even though it's hard and causes pain, because of those people we look to #whatawoman #bellhooks #love #SemST",FAVOR,AGAINST,False
+M0 Majority,1256,Feminist Movement,@whenindoubtdo the trigger levels are over 9000 #SemST,NONE,AGAINST,False
+M0 Majority,340,Atheism,We all end to come out! #Diversity be who you are. #SemST,NONE,AGAINST,False
+M1 Softmax,1933,Hillary Clinton,"@gerfingerpoken2 he made a careless mistake, she deliberately broke many laws & still lies about it. #SemST",AGAINST,NONE,False
+M1 Softmax,1023,Feminist Movement,"Women don't make 75% less than men for the same job. Women, on average, make less then men. Look it up feminazis. #EqualPayDay #SemST",AGAINST,FAVOR,False
+M1 Softmax,273,Atheism,Beware of the prosperity doctrines of greed and vanity! #deception #Greed #vanity #truth #wisdom #SemST,NONE,AGAINST,False
+M1 Softmax,603,Atheism,I'm #SingleBecause MOST of you mortals are some high maintenance whiny ass little bitches! #EarthShatteringMicDrop #FSM #SemST,NONE,AGAINST,False
+M1 Softmax,156,Atheism,"The worst day of my life so far is here, setting my Nan to rest. Even as a physicist, times like these make you wonder. #SemST",NONE,AGAINST,False
+M1 Softmax,1702,Hillary Clinton,"Problem with #libertarian is it's not even a decreed party. A house devided against itself, will not stand. think this news to #SemST",NONE,AGAINST,False
+M1 Softmax,2723,Legalization of Abortion,Spent the WHOLE day on my highlight film from my Israel trip...I'll post the link and Instagram the link to it  #ballislife #SemST,NONE,AGAINST,False
+M1 Softmax,2697,Legalization of Abortion,@Catniptwoshoes @hoursofChaos @bindelj if men could get pregnant things would change pretty quickly! #BackOff #SemST,FAVOR,AGAINST,False
+M1 Softmax,1382,Feminist Movement,Communists can relate to how we feel. #communist #faith #karlmarx #SemST,NONE,AGAINST,False
+M1 Softmax,962,Climate Change is a Real Concern,@RepTomMarino my priority is to address #SemST,NONE,FAVOR,False
+M1 Softmax,1259,Feminist Movement,"hooks says that we continue,even though it's hard and causes pain, because of those people we look to #whatawoman #bellhooks #love #SemST",FAVOR,AGAINST,False
+M1 Softmax,1256,Feminist Movement,@whenindoubtdo the trigger levels are over 9000 #SemST,NONE,AGAINST,False
+M1 Softmax,340,Atheism,We all end to come out! #Diversity be who you are. #SemST,NONE,AGAINST,False
+M1 Softmax,1744,Hillary Clinton,Ding Dong ____ _____ __ ____ #SemST,NONE,AGAINST,False
+M1 Softmax,1863,Hillary Clinton,I can vote in 2016 after all ayyyyyyyyyy #SemST,NONE,AGAINST,False
+M2 Naive Bayes,1023,Feminist Movement,"Women don't make 75% less than men for the same job. Women, on average, make less then men. Look it up feminazis. #EqualPayDay #SemST",AGAINST,FAVOR,False
+M2 Naive Bayes,2015,Hillary Clinton,"@koolkat14215 Haha, I LOVE your header! #SemST",NONE,AGAINST,False
+M2 Naive Bayes,273,Atheism,Beware of the prosperity doctrines of greed and vanity! #deception #Greed #vanity #truth #wisdom #SemST,NONE,AGAINST,False
+M2 Naive Bayes,603,Atheism,I'm #SingleBecause MOST of you mortals are some high maintenance whiny ass little bitches! #EarthShatteringMicDrop #FSM #SemST,NONE,AGAINST,False
+M2 Naive Bayes,1702,Hillary Clinton,"Problem with #libertarian is it's not even a decreed party. A house devided against itself, will not stand. think this news to #SemST",NONE,AGAINST,False
+M2 Naive Bayes,2723,Legalization of Abortion,Spent the WHOLE day on my highlight film from my Israel trip...I'll post the link and Instagram the link to it  #ballislife #SemST,NONE,AGAINST,False
+M2 Naive Bayes,2697,Legalization of Abortion,@Catniptwoshoes @hoursofChaos @bindelj if men could get pregnant things would change pretty quickly! #BackOff #SemST,FAVOR,AGAINST,False
+M2 Naive Bayes,1382,Feminist Movement,Communists can relate to how we feel. #communist #faith #karlmarx #SemST,NONE,AGAINST,False
+M2 Naive Bayes,962,Climate Change is a Real Concern,@RepTomMarino my priority is to address #SemST,NONE,FAVOR,False
+M2 Naive Bayes,1259,Feminist Movement,"hooks says that we continue,even though it's hard and causes pain, because of those people we look to #whatawoman #bellhooks #love #SemST",FAVOR,AGAINST,False
+M2 Naive Bayes,1256,Feminist Movement,@whenindoubtdo the trigger levels are over 9000 #SemST,NONE,FAVOR,False
+M2 Naive Bayes,340,Atheism,We all end to come out! #Diversity be who you are. #SemST,NONE,AGAINST,False
+M2 Naive Bayes,1744,Hillary Clinton,Ding Dong ____ _____ __ ____ #SemST,NONE,AGAINST,False
+M2 Naive Bayes,1863,Hillary Clinton,I can vote in 2016 after all ayyyyyyyyyy #SemST,NONE,AGAINST,False
+M2 Naive Bayes,2391,Legalization of Abortion,@Loriisright @DWMcAliley1791 @LitaZahn Yup. One of the MANY reasons I changed parties. #SemST,NONE,AGAINST,False
+M3 Linear SVM,1933,Hillary Clinton,"@gerfingerpoken2 he made a careless mistake, she deliberately broke many laws & still lies about it. #SemST",AGAINST,NONE,False
+M3 Linear SVM,1023,Feminist Movement,"Women don't make 75% less than men for the same job. Women, on average, make less then men. Look it up feminazis. #EqualPayDay #SemST",AGAINST,FAVOR,False
+M3 Linear SVM,273,Atheism,Beware of the prosperity doctrines of greed and vanity! #deception #Greed #vanity #truth #wisdom #SemST,NONE,AGAINST,False
+M3 Linear SVM,188,Atheism,"Every time I arrive at my home, I'm n constant awe of how much my God loves me .My family is better than urs. I LOVE MY LIFE #Blessed #SemST",AGAINST,NONE,False
+M3 Linear SVM,2279,Hillary Clinton,"I am a big HILLARY Clinton supporter. My plan is working, poor Donnie doesn't even know. #Trump2016 #SemST",AGAINST,FAVOR,False
+M3 Linear SVM,2697,Legalization of Abortion,@Catniptwoshoes @hoursofChaos @bindelj if men could get pregnant things would change pretty quickly! #BackOff #SemST,FAVOR,AGAINST,False
+M3 Linear SVM,511,Atheism,Will you fail an already win?...just to call it quits on God?! Believe he will and he can! #SemST,AGAINST,FAVOR,False
+M3 Linear SVM,1382,Feminist Movement,Communists can relate to how we feel. #communist #faith #karlmarx #SemST,NONE,AGAINST,False
+M3 Linear SVM,265,Atheism,"I know that my redeemer lives, and that in the end He will stand on the earth. #God #Christians #Christianity #love #mercy #SemST",AGAINST,NONE,False
+M3 Linear SVM,1259,Feminist Movement,"hooks says that we continue,even though it's hard and causes pain, because of those people we look to #whatawoman #bellhooks #love #SemST",FAVOR,AGAINST,False
+M3 Linear SVM,1256,Feminist Movement,@whenindoubtdo the trigger levels are over 9000 #SemST,NONE,FAVOR,False
+M3 Linear SVM,340,Atheism,We all end to come out! #Diversity be who you are. #SemST,NONE,AGAINST,False
+M3 Linear SVM,2109,Hillary Clinton,"RT @HillaryHaikus: #Ready because one day girls will say: I want to be President, too.  #ReadyForHillary #haiku #SemST",AGAINST,FAVOR,False
+M3 Linear SVM,330,Atheism,"IDC what the bible says, constitution says you can take it and shove it right back where it came from .. We aren't a theocracy. #SemST",FAVOR,AGAINST,False
+M3 Linear SVM,2801,Legalization of Abortion,"If the fetus isn't inside you, than shut up love #SemST",FAVOR,AGAINST,False

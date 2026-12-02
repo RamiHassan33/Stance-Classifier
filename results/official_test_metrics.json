@@ -1,0 +1,9 @@
+{
+  "model": "M3 Linear SVM",
+  "features": "bow_bigrams",
+  "parameter": 0.01,
+  "n_train": 2814,
+  "n_test": 1249,
+  "test_favg": 0.646467087366575,
+  "test_accuracy": 0.6477181745396317
+}

@@ -8,7 +8,7 @@ from sklearn.metrics import accuracy_score, f1_score
 from sklearn.model_selection import train_test_split
 
 ROOT = Path(__file__).resolve().parent.parent
-DATA_PATH = ROOT / 'training_data.tsv'
+DATA_PATH = ROOT / "data" / "training_data.tsv"
 DATA_URL = ('https://raw.githubusercontent.com/emsrc/'
             'SemEval2016_T6_Stance_Detection/master/'
             'semeval2016-task6-trainingdata-utf-8.txt')
