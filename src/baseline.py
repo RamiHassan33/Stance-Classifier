@@ -16,8 +16,8 @@ from sklearn.metrics import accuracy_score, f1_score
 from sklearn.pipeline import Pipeline
 
 URL = 'https://raw.githubusercontent.com/emsrc/SemEval2016_T6_Stance_Detection/master/semeval2016-task6-trainingdata-utf-8.txt'
-root = Path(__file__).resolve().parent
-path = root/'training_data.tsv'
+root = Path(__file__).resolve().parent.parent
+path = root / 'data' / 'training_data.tsv'
 if not path.exists():
     response = requests.get(URL, timeout=45)
     response.raise_for_status()
