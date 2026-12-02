@@ -1,7 +1,7 @@
 """NumPy implementation of 3-class softmax regression, trained with batch GD.
 
 The model (not text vectorization or evaluation) is implemented from scratch.
-Run: python3 softmax.py
+Run: python3 src/softmax.py
 """
 import argparse
 import numpy as np
@@ -96,7 +96,7 @@ def main():
         print(f'lambda={lam:g}: final loss={model.loss_history[-1]:.4f}; '
               f'validation Favg={rows[-1]["f_avg"]:.4f}')
     results = pd.DataFrame(rows)
-    results.to_csv(ROOT / 'regularization_results.csv', index=False)
+    results.to_csv(ROOT / "results" / "regularization_results.csv", index=False)
     plot_data = results[results.model == 'Scratch softmax']
     fig, ax = plt.subplots(figsize=(7, 4))
     positions = np.arange(len(sweep))
@@ -110,11 +110,11 @@ def main():
     ax.set_title('L2 regularization sweep (unigrams)')
     ax.legend()
     fig.tight_layout()
-    fig.savefig(ROOT / 'regularization_sweep.png', dpi=200)
+    fig.savefig(ROOT / "figures" / "regularization_sweep.png", dpi=200)
     plt.close(fig)
     print('\n' + results[['model', 'split', 'lambda', 'f_avg', 'accuracy']].to_string(index=False))
 
-    # M2: bigrams, held constant at lambda=0.01 for a controlled feature comparison.
+    # Feature comparison: unigrams vs. unigrams + bigrams, using softmax with lambda=0.01.
     comparison = []
     for ngrams in (1, 2):
         model, tr, va, vocab_size = run_one(train, val, regularization=0.01,
@@ -123,7 +123,7 @@ def main():
                            'vocab_size': vocab_size, 'train_favg': tr['f_avg'],
                            'val_favg': va['f_avg'], 'val_accuracy': va['accuracy']})
     comp = pd.DataFrame(comparison)
-    comp.to_csv(ROOT / 'ngram_comparison.csv', index=False)
+    comp.to_csv(ROOT / "results" / "ngram_comparison.csv", index=False)
     print('\nN-gram comparison (lambda=0.01):\n', comp.to_string(index=False))
     print('\nSaved regularization_results.csv, regularization_sweep.png, ngram_comparison.csv')
 
