@@ -32,7 +32,7 @@ print('By target:\n',pd.crosstab(df.Target,df.Stance).to_string())
 plt.figure(figsize=(6.4,3.5))
 pd.crosstab(df.Target,df.Stance).plot(kind='bar', stacked=True, ax=plt.gca())
 plt.legend(title='Stance', bbox_to_anchor=(1.01,1), loc='upper left'); plt.ylabel('Number of tweets'); plt.xlabel('Target topic'); plt.xticks(rotation=20,ha='right')
-plt.tight_layout(); plt.savefig(root/'class_distribution.png', dpi=200)
+plt.tight_layout(); plt.savefig(root / 'figures' / 'class_distribution.png', dpi=200)
 # Official test remains unseen. Split the available official training file for preliminary metrics.
 train, val = train_test_split(df, test_size=.20, random_state=42, stratify=df['Target']+'|'+df['Stance'])
 y_train, y_val = train.Stance, val.Stance
