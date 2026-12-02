@@ -1,40 +1,47 @@
 # Topic-Aware Stance Detection in Tweets
 
-**Introduction to Machine Learning | American University of Beirut | Fall 2026**  
+**Introduction to Machine Learning | American University of Beirut | Fall 2026**
+
 **Team:** Arek Bedros Kalayjian, Rami Hassan, Naji Kharsa
 
-## Project overview
+## Project Overview
 
-We classify English tweets as **FAVOR**, **AGAINST**, or **NONE** toward a specified target using the [SemEval-2016 Task 6 (Task A)](https://aclanthology.org/S16-1003/) dataset.
+This project classifies English tweets as **FAVOR**, **AGAINST**, or **NONE** toward a specified target using the SemEval-2016 Task 6 (Task A) dataset.
 
-Our research investigates **how classification algorithms and text representations affect stance detection, and where different approaches succeed or fail**. The main contribution is a reproducible comparison, including a softmax regression classifier implemented from scratch with NumPy, together with topic-level and error analysis. Training-set size is a secondary investigation.
+**Research Question:** How do different machine learning algorithms and text feature representations affect stance detection performance across different topics?
 
-## Dataset and evaluation
+We compare three classification algorithms against a majority-class baseline. Our main contribution includes implementing multiclass softmax regression from scratch using NumPy, comparing text representations, and analyzing classification errors across topics.
 
-The dataset contains **2,814 labeled training tweets** across five topics: Atheism, Climate Change, Feminist Movement, Hillary Clinton, and Legalization of Abortion. We use a stratified **80/20 development split** (2,251 training; 563 validation), with random seed 42. The separately released official test set is reserved for final evaluation.
+## Dataset and Evaluation
 
-Our primary metric is the official stance measure:
+The dataset contains **2,814 labeled development tweets** across five targets: Atheism, Climate Change, Feminist Movement, Hillary Clinton, and Legalization of Abortion.
 
-\[
-F_{\mathrm{avg}}=\frac{F1_{\mathrm{FAVOR}}+F1_{\mathrm{AGAINST}}}{2}.
-\]
+- Development split: 80% training (2,251 tweets), 20% validation (563 tweets).
+- Official test set: 1,249 separate labeled tweets.
+- Random seed: 42.
 
-We also examine accuracy, per-topic F1, and confusion matrices.
+Datasets are stored locally in `data/training_data.tsv` and `data/test_data.tsv`.
+
+Our primary evaluation metric is:
+
+**Favg = (F1 FAVOR + F1 AGAINST) / 2**
+
+We also examine accuracy, per-topic performance, confusion matrices, and representative classification errors.
 
 ## Models
 
 | ID | Algorithm | Implementation |
 |---|---|---|
-| M0 | Majority-class baseline | scikit-learn `DummyClassifier` |
-| M1 | Multiclass softmax regression | **From scratch, NumPy** |
+| M0 | Majority-class baseline | scikit-learn |
+| M1 | Multiclass softmax regression | From scratch, NumPy |
 | M2 | Multinomial Naive Bayes | scikit-learn |
-| M3 | Linear SVM | scikit-learn |
+| M3 | Linear Support Vector Machine | scikit-learn |
 
-**Feature choices** (unigrams, unigrams + bigrams, and TF-IDF) are evaluated separately from algorithm choice.
+Feature representations include Bag-of-Words unigrams, unigrams + bigrams, and TF-IDF.
 
-## Setup and usage
+## Setup and Usage
 
-From the repository root, install dependencies:
+Install dependencies from the repository root:
 
 ```bash
 python3 -m pip install -r requirements.txt
@@ -50,34 +57,49 @@ python3 src/tune_models.py
 python3 src/learning_curve.py
 ```
 
-For the original from-scratch softmax training and L2 sweep:
+To reproduce the original softmax regularization and feature experiments:
 
 ```bash
 python3 src/softmax.py
 ```
 
-Scripts load `training_data.tsv` from the repository root or download it from the [dataset mirror](https://github.com/emsrc/SemEval2016_T6_Stance_Detection) if absent. Generated tables and plots are stored in `results/` and `figures/` (some older outputs may remain in the root). Source scripts are in `src/`.
+Generated results and figures are saved in `results/` and `figures/`, respectively.
 
-**Final evaluation:** Only after fixing the chosen model and hyperparameters, obtain the official labeled test file and run `src/final_evaluation.py` as documented in that script. Do not tune models against the official test set.
+## Experimental Results
 
-## Initial validation results
+Best configurations selected using validation Favg:
 
-These results use **unigram word counts** on the same 563-example validation set, **not the official test set**.
-
-| Model | Validation F_avg |
+| Model | Best Validation Favg |
 |---|---:|
-| M0: Majority | 0.3233 |
-| **M1: Softmax (L2 = 0.01)** | **0.6018** |
-| M2: Naive Bayes (alpha = 1) | 0.5895 |
-| M3: Linear SVM (C = 1) | 0.5978 |
+| M0: Majority baseline | 0.3233 |
+| M1: Softmax regression | 0.6097 |
+| M2: Naive Bayes | 0.6134 |
+| **M3: Linear SVM** | **0.6207** |
 
-These are initial configurations, not final model rankings. Further tuning and detailed error analysis are needed.
+**Selected model:** Linear SVM with Bag-of-Words unigrams + bigrams, using C = 0.01.
+
+### Official Test Results
+
+The selected model was retrained on all 2,814 development tweets and evaluated on the separate 1,249-tweet official test set.
+
+| Metric | Score |
+|---|---:|
+| **Test Favg** | **0.6465** |
+| Test accuracy | 0.6477 |
+
+The final evaluation was performed using:
+
+```bash
+python3 src/final_evaluation.py --test-file data/test_data.tsv --confirm-final
+```
+
+The official test set was used only after model selection. The results show that stance classification remains challenging, particularly for the **NONE** class and tweets expressing implicit or context-dependent opinions.
 
 ## References
 
 - [Mohammad et al. (2016), SemEval-2016 Task 6: Detecting Stance in Tweets](https://aclanthology.org/S16-1003/)
-- [SemEval-2016 Task 6 dataset/code mirror](https://github.com/emsrc/SemEval2016_T6_Stance_Detection)
+- [SemEval-2016 Task 6 dataset mirror](https://github.com/emsrc/SemEval2016_T6_Stance_Detection)
 - [Patra et al. (2016), Stance Detection Using Support Vector Machines](https://aclanthology.org/S16-1071/)
 - [scikit-learn documentation](https://scikit-learn.org/stable/)
 
-Please verify the dataset's redistribution terms before publishing copies of the data.
+*Dataset redistribution is subject to the original dataset's terms.*
