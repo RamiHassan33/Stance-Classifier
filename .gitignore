@@ -230,6 +230,3 @@ __pycache__/
 # Virtual environments
 .venv/
 venv/
-
-# Keep official test labels local
-data/test_data.tsv
