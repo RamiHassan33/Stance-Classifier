@@ -42,10 +42,10 @@ def main():
                         color='white' if cm[i, j] > cm.max() / 2 else 'black')
         print(f'{name}: validation Favg={metric_row(name, val.Stance, predicted)["f_avg"]:.4f}')
     fig.tight_layout()
-    fig.savefig(ROOT / 'confusion_matrices.png', dpi=200)
+    fig.savefig(ROOT / "figures" / "confusion_matrices.png", dpi=200)
     plt.close(fig)
     out = pd.DataFrame(topic_rows)
-    out.to_csv(ROOT / 'per_target_results.csv', index=False)
+    out.to_csv(ROOT / "results" / "per_target_results.csv", index=False)
     print('\nPer-target metrics:\n', out.to_string(index=False))
     print('\nSaved confusion_matrices.png and per_target_results.csv')
 
