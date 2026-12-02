@@ -20,6 +20,7 @@ def load_data():
         print('Downloading SemEval-2016 training data...')
         response = requests.get(DATA_URL, timeout=45)
         response.raise_for_status()
+        DATA_PATH.parent.mkdir(parents=True, exist_ok=True)
         DATA_PATH.write_bytes(response.content)
     df = pd.read_csv(DATA_PATH, sep='\t', encoding='utf-8',
                      keep_default_na=False, on_bad_lines='warn')
